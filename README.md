@@ -1,13 +1,3 @@
-# makefun-tiny-spreadsheet
-
-[![make.fun · tiny-spreadsheet-01-run-20261201](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/123456jjjxl-commits/makefun-tiny-spreadsheet/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard)
-[![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/123456jjjxl-commits/makefun-tiny-spreadsheet/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
-
-A tiny spreadsheet engine for make.fun's "Build a tiny spreadsheet, 1 December 2026" bounty.
-
-## Run it
-
-```sh
-MAKEFUN_INPUT_DIR=input MAKEFUN_OUTPUT_DIR=output node main.ts
-```
+[![make.fun](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
+[![Rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/123456jjjxl-commits/makefun-tiny-spreadsheet/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard)
+[![Reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/123456jjjxl-commits/makefun-tiny-spreadsheet/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
